@@ -1,4 +1,4 @@
-﻿namespace Template.Api.Tests;
+﻿namespace Mcp.Tests;
 
 public class UnitTest1
 {

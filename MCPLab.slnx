@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/McpClient/McpClient.csproj" />
+    <Project Path="src/McpConsoleServer/McpConsoleServer.csproj" />
+    <Project Path="src/McpWebServer/McpWebServer.csproj" />
+    <Project Path="src/McpCalculator/McpCalculator.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Mcp.Tests/Mcp.Tests.csproj" />
+  </Folder>
+</Solution>
